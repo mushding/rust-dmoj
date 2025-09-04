@@ -1,0 +1,23 @@
+id: rust-judge
+key: IkhZB5kaeNOMGVzgzzz1kfM0NdhA5q+m5vTHIdvjUy8Zqk78FgDKOYE5xB+yY1lzqbqbHjnWL2L5B1ZtYxYkYlbMwbkuYojfDCD5
+problem_storage_globs:
+  - /home/ubuntu/problems/*
+runtime:
+  as_x64: /usr/bin/x86_64-linux-gnu-as
+  as_x86: /usr/bin/as
+  awk: /usr/bin/mawk
+  cargo: /home/ubuntu/.cargo/bin/cargo
+  cat: /usr/bin/cat
+  g++: /usr/bin/g++
+  g++11: /usr/bin/g++
+  g++14: /usr/bin/g++
+  g++17: /usr/bin/g++
+  g++20: /usr/bin/g++
+  gcc: /usr/bin/gcc
+  gcc11: /usr/bin/gcc
+  ld_x64: /usr/bin/x86_64-linux-gnu-ld
+  ld_x86: /usr/bin/ld
+  perl: /usr/bin/perl
+  python3: /home/ubuntu/dmojsite/bin/python3
+  sed: /usr/bin/sed
+  tclsh: /usr/bin/tclsh

@@ -1,0 +1,11 @@
+archive: 12rustcompare.zip
+test_cases:
+- in: 12rustcompare.1.in
+  out: 12rustcompare.1.out
+  points: 10
+- in: 12rustcompare.2.in
+  out: 12rustcompare.2.out
+  points: 10
+- in: 12rustcompare.3.in
+  out: 12rustcompare.3.out
+  points: 10

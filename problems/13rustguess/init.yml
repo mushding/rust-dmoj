@@ -1,0 +1,11 @@
+archive: 13rustguess.zip
+test_cases:
+- in: 13rustguess.1.in
+  out: 13rustguess.1.out
+  points: 10
+- in: 13rustguess.2.in
+  out: 13rustguess.2.out
+  points: 10
+- in: 13rustguess.3.in
+  out: 13rustguess.3.out
+  points: 10

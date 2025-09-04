@@ -1,0 +1,11 @@
+archive: helloworld.zip
+test_cases:
+- in: helloworld.1.in
+  out: helloworld.1.out
+  points: 10
+- in: helloworld.2.in
+  out: helloworld.2.out
+  points: 10
+- in: helloworld.3.in
+  out: helloworld.3.out
+  points: 10
